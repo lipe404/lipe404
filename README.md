@@ -17,11 +17,11 @@ Estudei História e Relações Internacionais e hoje curso Análise e Desenvolvi
 <!-- stats:start -->
 | Repositórios públicos | Estrelas recebidas | Repositórios com push nos últimos 90 dias |
 | ---: | ---: | ---: |
-| 30 | 3 | 14 |
+| 21 | 3 | 14 |
 
-![Repositórios por linguagem principal. TypeScript: 11; JavaScript: 8; Python: 7; HTML: 3; CSS: 1](assets/linguagens.svg)
+![Repositórios por linguagem principal. TypeScript: 10; JavaScript: 5; Python: 3; HTML: 2; CSS: 1](assets/linguagens.svg)
 
-<sub>Dados da API do GitHub, atualizados em 25/11/2026. Apenas repositórios públicos próprios, sem forks, arquivados ou este README. Cada projeto conta uma vez na sua linguagem principal.</sub>
+<sub>Dados da API do GitHub, atualizados em 01/12/2026. Apenas repositórios públicos próprios, sem forks, arquivados ou este README. Cada projeto conta uma vez na sua linguagem principal.</sub>
 <!-- stats:end -->
 
 [Ver contribuições no GitHub](https://github.com/lipe404#contribution-graph)
