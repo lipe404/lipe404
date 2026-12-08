@@ -21,7 +21,7 @@ Estudei História e Relações Internacionais e hoje curso Análise e Desenvolvi
 
 ![Repositórios por linguagem principal. TypeScript: 10; JavaScript: 5; Python: 3; HTML: 2; CSS: 1](assets/linguagens.svg)
 
-<sub>Dados da API do GitHub, atualizados em 01/12/2026. Apenas repositórios públicos próprios, sem forks, arquivados ou este README. Cada projeto conta uma vez na sua linguagem principal.</sub>
+<sub>Dados da API do GitHub, atualizados em 08/12/2026. Apenas repositórios públicos próprios, sem forks, arquivados ou este README. Cada projeto conta uma vez na sua linguagem principal.</sub>
 <!-- stats:end -->
 
 [Ver contribuições no GitHub](https://github.com/lipe404#contribution-graph)
